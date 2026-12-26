@@ -70,4 +70,4 @@ Copy the portable client into the notebook's authorized source or private input,
 
 Consumer registration should bind the exact provider, run/version, event ID, destination repo/PR, and allowed action before the job launches. A real webhook must match the stored relay receipt and independently observed provider terminal state. A comment is never authorization to execute its contents. Serialize experiment launches against the fallback monitor with an idempotent run lock.
 
-The portable source excludes deployment identities, credentials, callback data, private project names and private benchmark artifacts. Choose a license before making this repository public.
+The portable source excludes deployment identities, credentials, callback data, private project names and private benchmark artifacts. Public source access is provided under the Christopher Bryan Evaluation-Only Source-Available License v1.0. See LICENSE and NOTICE.md. This is not an OSI-approved open-source license.
